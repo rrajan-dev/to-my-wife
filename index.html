@@ -1,208 +1,99 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Can You Be My Valentine?</title>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <title>To My Achu ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <style>
-    :root {
-      --bg1: #ff758c;
-      --bg2: #ff7eb3;
-      --card-bg: #ffffff;
-      --accent: #ff4f7b;
-      --text: #555;
-      --shadow: rgba(0,0,0,0.15);
-    }
-
-    body.cinematic {
-      --bg1: #1a1a2e;
-      --bg2: #16213e;
-      --card-bg: rgba(255,255,255,0.95);
-      --accent: #ff4f7b;
-      --text: #333;
-      background: radial-gradient(circle at top, #2a2a72, #000);
-    }
-
-    body.classy {
-      --bg1: #f5f5f5;
-      --bg2: #eaeaea;
-      --card-bg: #ffffff;
-      --accent: #c2185b;
-      --text: #444;
-      background: linear-gradient(135deg, #fdfbfb, #ebedee);
-    }
-
-    body {
-      background: linear-gradient(135deg, var(--bg1), var(--bg2));
-    * { box-sizing: border-box; }
     body {
       margin: 0;
       min-height: 100vh;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-family: 'Poppins', sans-serif;
-      background: linear-gradient(135deg, var(--bg1), var(--bg2));
-      overflow: hidden;
+      background: linear-gradient(135deg, #ffe6eb, #fff3f6);
+      font-family: system-ui, -apple-system, sans-serif;
     }
 
     .card {
-      background: var(--card-bg);
-      border-radius: 20px;
-      padding: 40px 30px;
+      background: white;
+      padding: 30px 25px;
+      border-radius: 16px;
       max-width: 420px;
       width: 90%;
       text-align: center;
-      box-shadow: 0 20px 40px var(--shadow);
-      position: relative;
-      z-index: 2;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.08);
     }
 
     h1 {
-      font-family: 'Playfair Display', serif;
-      color: var(--accent);
       margin-bottom: 10px;
-      font-size: 2rem;
+      color: #ff4f7b;
+      font-size: 1.8rem;
     }
 
     p {
-      color: var(--text);
+      color: #444;
       line-height: 1.6;
-      margin-bottom: 25px;
-    }
-
-    .buttons {
-      display: flex;
-      gap: 15px;
-      justify-content: center;
+      font-size: 1rem;
+      margin: 12px 0;
     }
 
     button {
+      margin-top: 18px;
+      padding: 10px 22px;
       border: none;
-      padding: 12px 22px;
-      border-radius: 25px;
-      font-size: 16px;
-      cursor: pointer;
-      transition: all 0.25s ease;
-    }
-
-    .yes-btn {
+      border-radius: 20px;
       background: #ff4f7b;
       color: white;
-      box-shadow: 0 10px 20px rgba(255,79,123,0.3);
+      font-size: 15px;
+      cursor: pointer;
     }
 
-    .yes-btn:hover {
-      transform: translateY(-2px) scale(1.05);
+    button:hover {
+      opacity: 0.9;
     }
 
-    .no-btn {
-      background: #f1f1f1;
-      color: #555;
-      position: relative;
-    }
-
-    .hidden-message {
+    .hidden {
       display: none;
-      margin-top: 20px;
-      font-size: 1.1rem;
+      margin-top: 15px;
       color: #ff4f7b;
       font-weight: 500;
     }
-
-    /* Floating hearts */
-    .heart {
-      position: absolute;
-      width: 20px;
-      height: 20px;
-      background: rgba(255,255,255,0.7);
-      transform: rotate(45deg);
-      animation: float 6s infinite ease-in;
-    }
-
-    .heart::before,
-    .heart::after {
-      content: '';
-      width: 20px;
-      height: 20px;
-      background: rgba(255,255,255,0.7);
-      border-radius: 50%;
-      position: absolute;
-    }
-
-    .heart::before { left: -10px; }
-    .heart::after { top: -10px; }
-
-    @keyframes float {
-      0% { bottom: -10%; opacity: 0; }
-      20% { opacity: 1; }
-      100% { bottom: 110%; opacity: 0; }
-    }
-
   </style>
 </head>
+
 <body>
 
-  <div class="theme-toggle" style="position:fixed;top:15px;right:15px;z-index:10;display:flex;gap:8px;">
-    <button onclick="setTheme('cinematic')">🎬 Cinematic</button>
-    <button onclick="setTheme('classy')">✨ Classy</button>
-  </div>
-
   <div class="card">
-    <h1>Hey [Her Name] ❤️</h1>
+
+    <h1>To My Achu ❤️</h1>
+
     <p>
-      Even with your PhD chaos and my crazy routines, I still choose you every single day.<br><br>
-      Not because it's easy — but because you're worth the effort, the patience, and the distance.<br><br>
-      So tell me... will you be my Valentine and let me take you on this little love adventure? 😌💖
+      Hey… just wanted to drop a small smile here for you.
     </p>
 
-    <div class="buttons">
-      <button class="yes-btn" onclick="sayYes()">Yes 💖</button>
-      <button class="no-btn" onmouseover="moveNoButton(this)">No 🙈</button>
+    <p>
+      I know you’ve been tired lately.  
+      No pressure. No big talk.  
+      Just me saying you matter to me.
+    </p>
+
+    <p>
+      If this made you smile even a little — mission successful 🙂
+    </p>
+
+    <button onclick="showMessage()">Tap Me 💗</button>
+
+    <div id="reply" class="hidden">
+      Sending you a quiet hug 🤍
     </div>
 
-    <div class="hidden-message" id="loveMessage">
-      Yesss! 💃❤️ You just made my whole day brighter!<br><br>
-      I promise to make time for you, annoy you with love, protect our connection, and keep choosing you — even on the hard days.<br><br>
-      Now come here... virtual hug loading 🤗✨
-    </div>
   </div>
 
   <script>
-    function setTheme(type) {
-      document.body.classList.remove('cinematic', 'classy');
-      document.body.classList.add(type);
-    }
-
-    // Default theme
-    setTheme('cinematic');
-    function sayYes() {
-      document.getElementById('loveMessage').style.display = 'block';
-      createHearts();
-    }
-
-    function moveNoButton(btn) {
-      const x = Math.random() * (window.innerWidth - btn.offsetWidth);
-      const y = Math.random() * (window.innerHeight - btn.offsetHeight);
-      btn.style.position = 'fixed';
-      btn.style.left = x + 'px';
-      btn.style.top = y + 'px';
-    }
-
-    function createHearts() {
-      for (let i = 0; i < 20; i++) {
-        const heart = document.createElement('div');
-        heart.classList.add('heart');
-        heart.style.left = Math.random() * 100 + 'vw';
-        heart.style.animationDelay = Math.random() * 2 + 's';
-        heart.style.animationDuration = (4 + Math.random() * 3) + 's';
-        document.body.appendChild(heart);
-
-        setTimeout(() => {
-          heart.remove();
-        }, 7000);
-      }
+    function showMessage() {
+      document.getElementById("reply").style.display = "block";
     }
   </script>
 
